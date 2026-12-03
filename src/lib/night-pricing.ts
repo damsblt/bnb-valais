@@ -109,13 +109,13 @@ export function guestNightPrice(
   guests: GuestCount,
 ): number | undefined {
   if (typeof tiers === "number") {
-    return tiers > 0 ? Math.round(tiers) : undefined;
+    return tiers > 0 ? tiers : undefined;
   }
   if (!tiers || typeof tiers !== "object") return undefined;
   const o = tiers as Record<string, number>;
   const raw = o[String(guests)] ?? (o as GuestNightPrices)[guests];
   if (raw == null || !Number.isFinite(raw) || raw <= 0) return undefined;
-  return Math.round(raw);
+  return raw;
 }
 
 export function hasPublicPricingData(
@@ -190,7 +190,9 @@ export function formatChf(
 }
 
 export function formatChfCompact(amount: number): string {
-  return String(Math.round(amount));
+  const rounded = Math.round(amount * 100) / 100;
+  if (Number.isInteger(rounded)) return String(rounded);
+  return rounded.toFixed(2).replace(/0$/, "");
 }
 
 export function formatGuestPricesSummary(

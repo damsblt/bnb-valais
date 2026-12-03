@@ -22,6 +22,16 @@ import {
   meetsMinimumStay,
 } from "@/lib/typeform-prefill";
 
+function privateOfferPercent(offer: {
+  listPriceChf: number;
+  payPriceChf: number;
+}): number {
+  if (offer.listPriceChf <= 0 || offer.payPriceChf >= offer.listPriceChf) return 0;
+  return Math.round(
+    ((offer.listPriceChf - offer.payPriceChf) / offer.listPriceChf) * 100,
+  );
+}
+
 export type CheckoutQuote = {
   checkIn: string;
   checkOut: string;
@@ -97,7 +107,7 @@ export async function quotePaidStay(input: {
       subtotal,
       discount,
       total,
-      percentOff: offer ? 10 : percentOff,
+      percentOff: offer ? privateOfferPercent(offer) : percentOff,
       promoCode: offer ? null : promoCode,
     },
   };

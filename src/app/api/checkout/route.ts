@@ -75,7 +75,7 @@ export async function POST(request: Request) {
         price_data: {
           currency: "chf",
           ...(automaticTax ? { tax_behavior: "exclusive" as const } : {}),
-          unit_amount: quote.total * 100,
+          unit_amount: Math.round(quote.total * 100),
           product_data: {
             name:
               locale === "de"

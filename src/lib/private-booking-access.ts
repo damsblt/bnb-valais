@@ -40,6 +40,14 @@ const INVITES: PrivateBookingInvite[] = [
     listPriceChf: 390,
     payPriceChf: 350,
   },
+  {
+    token: "36f24e3daaf260986ba5f3359472493b9db5eb5cbb3889d0",
+    checkIn: "2026-12-04",
+    checkOut: "2026-12-06",
+    guests: 2,
+    listPriceChf: 397,
+    payPriceChf: 397,
+  },
 ];
 
 function sameToken(provided: string, expected: string): boolean {

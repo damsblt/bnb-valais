@@ -70,7 +70,9 @@ export default function StayTotalSummary({
             <dt>
               {copy.stayTotalNights.replace("{count}", String(nights.length))}
             </dt>
-            <dd className={`font-medium ${fixedOffer ? "text-neutral-400 line-through" : ""}`}>
+            <dd
+              className={`font-medium ${discount > 0 ? "text-neutral-400 line-through" : ""}`}
+            >
               {formatChf(subtotal, locale)}
             </dd>
           </div>
