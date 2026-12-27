@@ -28,7 +28,11 @@ export default function AdminLayout({
           : content.reservationsPageTitle;
 
   return (
-    <div className="mx-auto max-w-3xl px-6 py-12 md:px-12 md:py-16">
+    <div
+      className={`mx-auto px-6 py-12 md:px-12 md:py-16 ${
+        section === "reservations" ? "max-w-5xl" : "max-w-3xl"
+      }`}
+    >
       <div className="flex flex-wrap items-start justify-between gap-4">
         <h1 className="text-3xl font-semibold text-neutral-900">{title}</h1>
         <button

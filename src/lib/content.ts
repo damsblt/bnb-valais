@@ -77,6 +77,25 @@ export type SiteContent = {
     loginHint: string;
     loginButton: string;
     logoutButton: string;
+    arrivalsTitle: string;
+    arrivalsHint: string;
+    arrivalsLoading: string;
+    arrivalsLoadError: string;
+    arrivalsMissingFile: string;
+    arrivalsEmptyChannel: string;
+    arrivalsChannelAirbnb: string;
+    arrivalsChannelBooking: string;
+    arrivalsChannelDirect: string;
+    arrivalsColName: string;
+    arrivalsColCheckIn: string;
+    arrivalsColCheckOut: string;
+    arrivalsColGuests: string;
+    arrivalsColAmount: string;
+    arrivalsColChannel: string;
+    arrivalsUploadMain: string;
+    arrivalsUploadDirect: string;
+    arrivalsUploadSuccess: string;
+    arrivalsUploadError: string;
     requestsTitle: string;
     requestsEmpty: string;
     requestsRefresh: string;
@@ -358,6 +377,27 @@ const content: Record<Locale, SiteContent> = {
       loginHint: "",
       loginButton: "Se connecter",
       logoutButton: "Déconnexion",
+      arrivalsTitle: "Arrivées confirmées",
+      arrivalsHint:
+        "Uniquement les arrivées confirmées encore en cours ou à venir, tirées du fichier Excel, groupées par canal.",
+      arrivalsLoading: "Chargement des arrivées confirmées…",
+      arrivalsLoadError: "Impossible de charger le récapitulatif des arrivées.",
+      arrivalsMissingFile:
+        "Le fichier Excel n’est pas encore sur le serveur. Déposez Réservations.xlsx ci-dessous pour afficher les arrivées.",
+      arrivalsEmptyChannel: "Aucune arrivée confirmée sur ce canal.",
+      arrivalsChannelAirbnb: "Airbnb",
+      arrivalsChannelBooking: "Booking.com",
+      arrivalsChannelDirect: "Direct / Stripe",
+      arrivalsColName: "Nom",
+      arrivalsColCheckIn: "Arrivée",
+      arrivalsColCheckOut: "Départ",
+      arrivalsColGuests: "Personnes",
+      arrivalsColAmount: "Montant",
+      arrivalsColChannel: "Canal",
+      arrivalsUploadMain: "Mettre à jour Réservations.xlsx",
+      arrivalsUploadDirect: "Mettre à jour Réservation directe.xlsx",
+      arrivalsUploadSuccess: "Fichier Excel enregistré. Récapitulatif mis à jour.",
+      arrivalsUploadError: "Impossible d’enregistrer le fichier Excel.",
       requestsTitle: "Demandes de réservation (site)",
       requestsEmpty: "Aucune demande pour le moment.",
       requestsRefresh: "Actualiser",
@@ -673,6 +713,27 @@ const content: Record<Locale, SiteContent> = {
       loginHint: "",
       loginButton: "Sign in",
       logoutButton: "Sign out",
+      arrivalsTitle: "Confirmed arrivals",
+      arrivalsHint:
+        "Only confirmed arrivals that are ongoing or upcoming, from the Excel file, grouped by channel.",
+      arrivalsLoading: "Loading confirmed arrivals…",
+      arrivalsLoadError: "Could not load the arrivals summary.",
+      arrivalsMissingFile:
+        "The Excel file is not on the server yet. Upload Réservations.xlsx below to show arrivals.",
+      arrivalsEmptyChannel: "No confirmed arrival on this channel.",
+      arrivalsChannelAirbnb: "Airbnb",
+      arrivalsChannelBooking: "Booking.com",
+      arrivalsChannelDirect: "Direct / Stripe",
+      arrivalsColName: "Name",
+      arrivalsColCheckIn: "Arrival",
+      arrivalsColCheckOut: "Departure",
+      arrivalsColGuests: "Guests",
+      arrivalsColAmount: "Amount",
+      arrivalsColChannel: "Channel",
+      arrivalsUploadMain: "Update Réservations.xlsx",
+      arrivalsUploadDirect: "Update Réservation directe.xlsx",
+      arrivalsUploadSuccess: "Excel file saved. Summary updated.",
+      arrivalsUploadError: "Could not save the Excel file.",
       requestsTitle: "Booking requests (website)",
       requestsEmpty: "No requests yet.",
       requestsRefresh: "Refresh",
@@ -987,6 +1048,27 @@ const content: Record<Locale, SiteContent> = {
       loginHint: "",
       loginButton: "Anmelden",
       logoutButton: "Abmelden",
+      arrivalsTitle: "Bestätigte Anreisen",
+      arrivalsHint:
+        "Nur bestätigte Anreisen, die laufen oder bevorstehen, aus der Excel-Datei, gruppiert nach Kanal.",
+      arrivalsLoading: "Bestätigte Anreisen werden geladen…",
+      arrivalsLoadError: "Die Anreiseübersicht konnte nicht geladen werden.",
+      arrivalsMissingFile:
+        "Die Excel-Datei liegt noch nicht auf dem Server. Laden Sie Réservations.xlsx unten hoch, um die Anreisen anzuzeigen.",
+      arrivalsEmptyChannel: "Keine bestätigte Anreise auf diesem Kanal.",
+      arrivalsChannelAirbnb: "Airbnb",
+      arrivalsChannelBooking: "Booking.com",
+      arrivalsChannelDirect: "Direkt / Stripe",
+      arrivalsColName: "Name",
+      arrivalsColCheckIn: "Anreise",
+      arrivalsColCheckOut: "Abreise",
+      arrivalsColGuests: "Personen",
+      arrivalsColAmount: "Betrag",
+      arrivalsColChannel: "Kanal",
+      arrivalsUploadMain: "Réservations.xlsx aktualisieren",
+      arrivalsUploadDirect: "Réservation directe.xlsx aktualisieren",
+      arrivalsUploadSuccess: "Excel-Datei gespeichert. Übersicht aktualisiert.",
+      arrivalsUploadError: "Excel-Datei konnte nicht gespeichert werden.",
       requestsTitle: "Buchungsanfragen (Website)",
       requestsEmpty: "Noch keine Anfragen.",
       requestsRefresh: "Aktualisieren",
