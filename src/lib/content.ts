@@ -379,7 +379,7 @@ const content: Record<Locale, SiteContent> = {
       logoutButton: "Déconnexion",
       arrivalsTitle: "Arrivées confirmées",
       arrivalsHint:
-        "Récapitulatif tiré du fichier Excel des réservations. Uniquement les séjours encore en cours ou à venir, groupés par canal. Les demandes en attente restent plus bas.",
+        "Uniquement les arrivées confirmées encore en cours ou à venir, tirées du fichier Excel, groupées par canal.",
       arrivalsLoading: "Chargement des arrivées confirmées…",
       arrivalsLoadError: "Impossible de charger le récapitulatif des arrivées.",
       arrivalsMissingFile:
@@ -715,7 +715,7 @@ const content: Record<Locale, SiteContent> = {
       logoutButton: "Sign out",
       arrivalsTitle: "Confirmed arrivals",
       arrivalsHint:
-        "Summary from the reservations Excel file. Only stays that are ongoing or upcoming, grouped by channel. Pending requests stay below.",
+        "Only confirmed arrivals that are ongoing or upcoming, from the Excel file, grouped by channel.",
       arrivalsLoading: "Loading confirmed arrivals…",
       arrivalsLoadError: "Could not load the arrivals summary.",
       arrivalsMissingFile:
@@ -1050,7 +1050,7 @@ const content: Record<Locale, SiteContent> = {
       logoutButton: "Abmelden",
       arrivalsTitle: "Bestätigte Anreisen",
       arrivalsHint:
-        "Übersicht aus der Excel-Datei der Reservationen. Nur laufende oder kommende Aufenthalte, gruppiert nach Kanal. Offene Anfragen bleiben darunter.",
+        "Nur bestätigte Anreisen, die laufen oder bevorstehen, aus der Excel-Datei, gruppiert nach Kanal.",
       arrivalsLoading: "Bestätigte Anreisen werden geladen…",
       arrivalsLoadError: "Die Anreiseübersicht konnte nicht geladen werden.",
       arrivalsMissingFile:
