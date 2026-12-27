@@ -1,5 +1,6 @@
 "use client";
 
+import AdminConfirmedArrivals from "@/components/AdminConfirmedArrivals";
 import AdminOrangeCalendar from "@/components/AdminOrangeCalendar";
 import AdminReservationRequests from "@/components/AdminReservationRequests";
 import AdminResendTemplateSync from "@/components/AdminResendTemplateSync";
@@ -22,6 +23,8 @@ export default function AdminReservationsDashboard({
 }: AdminReservationsDashboardProps) {
   return (
     <>
+      <AdminConfirmedArrivals content={content} />
+
       <AdminReservationRequests
         content={content}
         typeformConfigured={typeformConfigured}
